@@ -13,16 +13,15 @@ Repository: [https://github.com/Ravindranadhmamillapalli/nse-ai-trading-fe.git](
 
 ## Run
 
-1. Start the backend on port `8080` with JDK 25.
-2. In this folder:
-
 ```bash
 npm install
 npm run dev
 ```
 
-The Vite dev server proxies `/api` to `http://localhost:8080`.
+The Vite dev server proxies `/api` to `https://nse-ai-trading-b3jv.onrender.com`.
 
 Open [http://localhost:5173](http://localhost:5173).
 
-Optional: set `VITE_API_BASE` if the API is hosted somewhere other than the proxy.
+On Vercel, `vercel.json` rewrites `/api/*` to the same Render API.
+
+Optional: set `VITE_API_BASE` or `VITE_PROXY_TARGET` to use a different API host.

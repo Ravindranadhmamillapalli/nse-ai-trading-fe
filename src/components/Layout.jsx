@@ -83,7 +83,7 @@ export default function Layout() {
 
         {error ? (
           <div className="banner">
-            Cannot reach the trading backend on port 8080. Start <code>nse-ai-trading</code>, then refresh.
+            Cannot reach the trading backend. Start the API, then refresh.
             <span>{error.message}</span>
           </div>
         ) : null}
